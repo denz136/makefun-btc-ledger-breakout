@@ -8,7 +8,7 @@ import json
 import sys
 
 STEP_MS = 15 * 60_000
-LOOKBACK = 3          # breakout look: close above the last 3 closes
+LOOKBACK = 3          # breakout look: close above the last 3 closes (swept 2-5, 3 best)
 TRAIL_BPS = 300       # trailing stop: 3% below the running peak close
 HOLD = '{"action":"hold"}'
 
